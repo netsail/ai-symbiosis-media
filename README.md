@@ -11,6 +11,7 @@ AI共生纪的原创科普短视频及文化地理讲解视频归档。用通俗
 | 03 | System Prompt（系统提示词） | [视频](ai-daily/03-system-prompt/video.mp4) |
 | 04 | Temperature（温度参数） | [视频](ai-daily/04-temperature/video.mp4) |
 | 05 | Context Window（上下文窗口） | [视频](ai-daily/05-context-window/video.mp4) |
+| 06 | Attention Mechanism（注意力机制） | [视频](ai-daily/06-attention-mechanism/video.mp4) |
 
 ## 纸币里的实景
 
